@@ -1,0 +1,12 @@
+{
+  "peak_sample_index": {
+    "prefix": "peak_sample_index",
+    "body": "peak_sample_index(${1:samples})",
+    "description": "Peak Sample Index \u00b7 Locate the first sample of greatest absolute magnitude, preserving the index for waveform annotation. Empty input returns minus one."
+  },
+  "Import peak_sample_index": {
+    "prefix": "use_peak_sample_index",
+    "body": "use vendor::peak_sample_index::peak_sample_index;",
+    "description": "Import the installed Peak Sample Index module"
+  }
+}
